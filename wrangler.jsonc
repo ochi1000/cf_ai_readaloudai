@@ -1,0 +1,27 @@
+{
+  "name": "cf-ai-readaloudai",
+  "main": "src/server.ts",
+  "compatibility_date": "2026-04-28",
+  "compatibility_flags": ["nodejs_compat"],
+  "ai": {
+    "binding": "AI",
+    "remote": true
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "BookReaderAgent",
+        "class_name": "BookReaderAgent"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["BookReaderAgent"]
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

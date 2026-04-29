@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.wrangler/
+.mf/
+.env
+.env.*
+dev-server*.log
+npm-debug.log*
